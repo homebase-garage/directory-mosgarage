@@ -1,0 +1,827 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "$remote-workspaces-srv", "$remote-workspaces-srv", "{1F68FE8B-BDE9-939A-2707-447D90144D1B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "srv-srv-shared", "srv-srv-shared", "{A72043FD-DEB3-8267-0D0B-75A08B4B9BD5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "msbuild-for-containers-main", "msbuild-for-containers-main", "{869C215A-DDE4-58AF-1FC5-3AEBDDF2B261}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MSBuildForContainers.ApiApp", "$remote-workspaces-srv\srv-srv-shared\msbuild-for-containers-main\MSBuildForContainers.ApiApp\MSBuildForContainers.ApiApp.csproj", "{5900FC18-20D9-2F0A-AE4A-003DE5A650DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MSBuildForContainers.WebApp", "$remote-workspaces-srv\srv-srv-shared\msbuild-for-containers-main\MSBuildForContainers.WebApp\MSBuildForContainers.WebApp.csproj", "{C9B2F22B-EF7F-A03C-4084-A58021E10772}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AzureFunctions", "AzureFunctions", "{FB6009EA-4448-0DF2-C217-4F510124F647}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AppConfigSyncFunction", "AppConfigSyncFunction", "{44BD0B01-3CB6-63EF-36CF-5E6E0F775FB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppConfigSyncFunction", "$remote-workspaces-srv\AzureFunctions\AppConfigSyncFunction\AppConfigSyncFunction\AppConfigSyncFunction.csproj", "{3C500B51-847E-8D3B-64BF-261D177FC6ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppConfigSyncFunction.Tests", "$remote-workspaces-srv\AzureFunctions\AppConfigSyncFunction\AppConfigSyncFunction.Tests\AppConfigSyncFunction.Tests.csproj", "{37887D9A-AA41-234B-B3F5-72D9A339D23F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ServerlessKeyRotation", "ServerlessKeyRotation", "{D51999E0-232A-6E76-2E70-B2B8D9CB62FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessKeyRotation.Functions", "$remote-workspaces-srv\AzureFunctions\ServerlessKeyRotation\ServerlessKeyRotation.Functions\ServerlessKeyRotation.Functions.csproj", "{2A42DE45-31AB-D599-8E6D-F6C4BA001DE4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessKeyRotation.WebSite", "$remote-workspaces-srv\AzureFunctions\ServerlessKeyRotation\ServerlessKeyRotation.WebSite\ServerlessKeyRotation.WebSite.csproj", "{AFB23D3E-4565-716C-2B6D-CD52B692FE57}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TestingAzureFunctions", "TestingAzureFunctions", "{781083D2-52AB-6224-ECFB-77BEAF81E029}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyCalculatorFunctions", "$remote-workspaces-srv\AzureFunctions\TestingAzureFunctions\MoneyCalculatorFunctions\MoneyCalculatorFunctions.csproj", "{7189D965-AD81-7EB5-EA61-319DA5620737}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyCalculatorFunctions.Test", "$remote-workspaces-srv\AzureFunctions\TestingAzureFunctions\MoneyCalculatorFunctions.Test\MoneyCalculatorFunctions.Test.csproj", "{78C49F65-B86A-C1AE-93D4-BC5F1A598341}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CustomTriggerAndBinding", "CustomTriggerAndBinding", "{7217BEF2-8799-E53A-9D4E-FA6333B0683A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherMap", "$remote-workspaces-srv\AzureFunctions\CustomTriggerAndBinding\WeatherMap\WeatherMap.csproj", "{6504EEAE-1F0E-5B94-5599-6360998BE817}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Twitter", "$remote-workspaces-srv\AzureFunctions\CustomTriggerAndBinding\Twitter\Twitter.csproj", "{4C0CB166-8852-1D34-BD5D-6F69E513ADAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomTriggerAndBinding.Functions", "$remote-workspaces-srv\AzureFunctions\CustomTriggerAndBinding\CustomTriggerAndBinding.Functions\CustomTriggerAndBinding.Functions.csproj", "{AE053446-E801-330A-179B-85C9A71EBA80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Extensions", "$remote-workspaces-srv\AzureFunctions\CustomTriggerAndBinding\Extensions\Extensions.csproj", "{49417713-4E69-2B09-7417-55F20F0DC970}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DurableFunctionsStorageProviders", "DurableFunctionsStorageProviders", "{AD05BE90-86CC-11EC-8E2D-C918BE97A2FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DurableFunctionsStorageProviders.Functions", "$remote-workspaces-srv\AzureFunctions\DurableFunctionsStorageProviders\DurableFunctionsStorageProviders.Functions\DurableFunctionsStorageProviders.Functions.csproj", "{99AD7808-00B4-B10A-A277-031A901290CC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MonitoringAzureFunctions", "MonitoringAzureFunctions", "{78323907-6527-DC81-786E-9A004ECF14C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonitoringAzureFunctions", "$remote-workspaces-srv\AzureFunctions\MonitoringAzureFunctions\MonitoringAzureFunctions\MonitoringAzureFunctions.csproj", "{4FDB42BC-C539-6DA8-EC18-043CBDF1C150}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "project-design-system-ms", "project-design-system-ms", "{CB6BF04B-B50A-082B-8B57-4A65C5928F95}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D7675BFC-7306-EB5B-7476-38CBD91BFC19}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet", "dotnet", "{78FC9BCA-3AE1-FB39-57AF-16A389A084BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\project-design-system-ms\src\dotnet\test-project\aspnetapp.csproj", "{6EE14959-27AB-9AD1-BB74-2540EA8A4F1B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dapr-dotnet", "dapr-dotnet", "{E680C5ED-8FD9-52A8-BE64-EE7FC7609479}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\project-design-system-ms\src\dapr-dotnet\test-project\aspnetapp.csproj", "{21816BCB-7691-48A8-E3B4-1E8A04948F26}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-mssql", "dotnet-mssql", "{F271620B-5F60-5618-2776-092B67523921}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\project-design-system-ms\src\dotnet-mssql\test-project\aspnetapp.csproj", "{7C98DC34-3834-6004-4FB0-A8AC9DF2D1B4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-postgres", "dotnet-postgres", "{67F70CFB-83FA-DD06-C2D5-BB7C0530B5BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\project-design-system-ms\src\dotnet-postgres\test-project\aspnetapp.csproj", "{B956736F-A5DF-0ADF-E551-41CD7BD9BD81}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "srv-ecampuslerning.git", "srv-ecampuslerning.git", "{F72B2766-812F-3892-6AB0-75F213D58212}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ecampuslearning-project-system", "ecampuslearning-project-system", "{32E0BD6B-0A6F-C771-AD57-1CA7693E7F5D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "remote-development", "remote-development", "{78950C71-1291-35C3-59C2-1CFDB858F815}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FluentFTP", "FluentFTP", "{8835A319-A8A0-F0B9-3D12-33D6623EAF29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentFTP.Xunit", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\FluentFTP\FluentFTP.Xunit\FluentFTP.Xunit.csproj", "{FFCB936C-FAB8-4AE1-4766-1E9B698E0C03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharpExamples", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\FluentFTP\FluentFTP.CSharpExamples\CSharpExamples.csproj", "{946FD009-995A-D9C7-75BA-5A8780D23276}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentFTP", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\FluentFTP\FluentFTP\FluentFTP.csproj", "{FFCD4E4D-E233-C0C1-87E2-92D1FE9C307F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentFTP.Tests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\FluentFTP\FluentFTP.Tests\FluentFTP.Tests.csproj", "{BF64D3C9-2D63-0DEB-48BE-067781F442C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FluentFTP.Logging", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\FluentFTP\FluentFTP.Logging\FluentFTP.Logging.csproj", "{6C388A72-B23F-3640-FD5A-E3CF0BF88382}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "cloudadmin.git", "cloudadmin.git", "{6234DC1B-82B1-9DDA-46A6-B3598BAE2D6C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "project-design-system-ms", "project-design-system-ms", "{6B918995-A397-B306-FAB0-2442B13EEEE6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C29518C4-BE95-41D2-00D9-364FD8604997}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet", "dotnet", "{FF261D9F-205B-957D-5F58-4C8118CB44B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-srv-shared\cloudadmin.git\project-design-system-ms\src\dotnet\test-project\aspnetapp.csproj", "{9FFFB29D-C188-07E4-E54E-C4BD25197323}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dapr-dotnet", "dapr-dotnet", "{03B5DCCB-7EEF-6A1F-0FC5-348045CE39E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-srv-shared\cloudadmin.git\project-design-system-ms\src\dapr-dotnet\test-project\aspnetapp.csproj", "{8A2B5977-BDD2-4CBD-75F3-B9981043C90C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-mssql", "dotnet-mssql", "{ABF35CA9-9822-BB8E-0033-C81E8EFA76F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-srv-shared\cloudadmin.git\project-design-system-ms\src\dotnet-mssql\test-project\aspnetapp.csproj", "{404D11DD-53C7-74B4-BD1B-42DD3AC57575}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-postgres", "dotnet-postgres", "{32651876-0376-2B4C-F65F-1CF0A54F5194}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-srv-shared\cloudadmin.git\project-design-system-ms\src\dotnet-postgres\test-project\aspnetapp.csproj", "{46963540-A836-C889-B5E9-6325377735B1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workspaces", "workspaces", "{CDF7670D-3EE5-229A-15CA-4000F45E6B0F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "modern-workplace-plus", "modern-workplace-plus", "{DA83E103-DB73-76D2-61BE-84E89F7AB037}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "spa-templates", "spa-templates", "{693617B4-517E-F468-B7E4-6E0465229A4F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.DotNet.Web.Spa.ProjectTemplates", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\modern-workplace-plus\spa-templates\src\Microsoft.DotNet.Web.Spa.ProjectTemplates.csproj", "{B58166F7-A56F-68BB-AC38-EBA76183CAD2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "azurefunctions", "azurefunctions", "{8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AppConfigSyncFunction", "AppConfigSyncFunction", "{319AD263-40F4-A77A-BB9C-045104B9967D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppConfigSyncFunction", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\AppConfigSyncFunction\AppConfigSyncFunction\AppConfigSyncFunction.csproj", "{9435EE4A-1E2F-D537-7080-46DE24266069}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppConfigSyncFunction.Tests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\AppConfigSyncFunction\AppConfigSyncFunction.Tests\AppConfigSyncFunction.Tests.csproj", "{D90422E8-3691-0394-5075-CBDF40BE60CA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ServerlessKeyRotation", "ServerlessKeyRotation", "{F8462D13-1F59-934D-4FF1-8CF1E6C6670F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessKeyRotation.Functions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\ServerlessKeyRotation\ServerlessKeyRotation.Functions\ServerlessKeyRotation.Functions.csproj", "{B4D76CA2-17EF-5545-8941-3FEABEDAF6A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerlessKeyRotation.WebSite", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\ServerlessKeyRotation\ServerlessKeyRotation.WebSite\ServerlessKeyRotation.WebSite.csproj", "{E3FDAF7E-B261-B65B-C117-B4458AE161EB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TestingAzureFunctions", "TestingAzureFunctions", "{19DFAF2F-6231-B7C2-14E1-1B36ED51F423}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyCalculatorFunctions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\TestingAzureFunctions\MoneyCalculatorFunctions\MoneyCalculatorFunctions.csproj", "{6FAEC555-E622-55A9-4DEF-235A752E1892}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoneyCalculatorFunctions.Test", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\TestingAzureFunctions\MoneyCalculatorFunctions.Test\MoneyCalculatorFunctions.Test.csproj", "{823DE5AA-0075-FA38-FBD8-35F07536EE7A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CustomTriggerAndBinding", "CustomTriggerAndBinding", "{6DE086DF-2B97-294A-FF70-F5F9062CCE91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherMap", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\CustomTriggerAndBinding\WeatherMap\WeatherMap.csproj", "{489ACD8D-B9A2-7E71-23A8-A424BA6EAF3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Twitter", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\CustomTriggerAndBinding\Twitter\Twitter.csproj", "{9D2D495C-169E-0774-6CAA-13B640AD7BFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomTriggerAndBinding.Functions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\CustomTriggerAndBinding\CustomTriggerAndBinding.Functions\CustomTriggerAndBinding.Functions.csproj", "{858945DC-7C69-22EE-A97D-FA8F9E4AD83D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Extensions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\CustomTriggerAndBinding\Extensions\Extensions.csproj", "{71C7E1C0-3140-34FF-F697-8BF247ECB235}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DurableFunctionsStorageProviders", "DurableFunctionsStorageProviders", "{00E25AA2-A523-8F04-47F3-EDD3E680AE2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DurableFunctionsStorageProviders.Functions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\DurableFunctionsStorageProviders\DurableFunctionsStorageProviders.Functions\DurableFunctionsStorageProviders.Functions.csproj", "{0B2DDCAD-64DD-C103-2CE0-DF5D72240C0E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MonitoringAzureFunctions", "MonitoringAzureFunctions", "{139B26D7-EF1E-6C70-BC7A-BD6E868D8092}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonitoringAzureFunctions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\workspaces\azurefunctions\MonitoringAzureFunctions\MonitoringAzureFunctions\MonitoringAzureFunctions.csproj", "{B82758F4-FE06-B0A4-F229-99627E0B2E33}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ghcr.io", "ghcr.io", "{9D8FEBC2-A771-2D6F-BF1D-5413E169CB07}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ecampuslearning", "ecampuslearning", "{FD5D3E4A-6AAC-D5E4-A6E8-85EBFDBD1CBA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "msbuild-for-containers-main", "msbuild-for-containers-main", "{2D5FCA93-2A36-2DF5-BF85-7EE25C9A0AD9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MSBuildForContainers.ApiApp", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\ghcr.io\ecampuslearning\msbuild-for-containers-main\MSBuildForContainers.ApiApp\MSBuildForContainers.ApiApp.csproj", "{B425D5B2-9DB0-4DFB-17F5-35A8F2412C2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MSBuildForContainers.WebApp", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\ghcr.io\ecampuslearning\msbuild-for-containers-main\MSBuildForContainers.WebApp\MSBuildForContainers.WebApp.csproj", "{8316286A-5931-B2C6-33AE-E9A7521BC45E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "project-design-system-ms", "project-design-system-ms", "{1467EF6C-1677-6535-4D74-E8D4B1B49E83}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{1F832F29-411C-2D7C-DE05-92032E6B675A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet", "dotnet", "{35B42C18-6219-7890-A0F5-2437D6B82B5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\project-design-system-ms\src\dotnet\test-project\aspnetapp.csproj", "{0E6794F9-9DB9-1E66-B121-BC60C6CF75D6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dapr-dotnet", "dapr-dotnet", "{88D557D4-23CA-9E46-1E18-BD76F44DFBA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\project-design-system-ms\src\dapr-dotnet\test-project\aspnetapp.csproj", "{2B25883F-2E0F-B992-844B-E5AB6F0FE786}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-mssql", "dotnet-mssql", "{0797BFC9-8FCC-70EB-32BD-2DE38A2E2A72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\project-design-system-ms\src\dotnet-mssql\test-project\aspnetapp.csproj", "{2B5B8526-853C-EA15-BBB2-7681B1B9877D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-postgres", "dotnet-postgres", "{609BB7A2-6289-2CF7-0A70-73C108419A7A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "aspnetapp", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\project-design-system-ms\src\dotnet-postgres\test-project\aspnetapp.csproj", "{DAA842CC-8A7E-0FEC-9337-A28812A795CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "containers", "containers", "{E1D73969-90DA-2C31-4791-FD323E23571A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "devcon-cloudnetwork", "devcon-cloudnetwork", "{2D9FFD11-3D61-D4E4-FEE6-1890E4864830}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "shared-components", "shared-components", "{FA62ECDE-E300-942D-715F-B7DF9F4519CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{5C757190-05FD-B461-AC9C-22C7A1EA6350}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Functions.Examples", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.Functions.Examples\Microsoft.Health.Functions.Examples.csproj", "{EA3A36B3-49A1-4DD1-7E55-8807F7688A88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Functions.Tests.Integration", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.Functions.Tests.Integration\Microsoft.Health.Functions.Tests.Integration.csproj", "{DF1EE639-D4A6-D9EB-DBE0-045C4D30C71C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchemaManager.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\SchemaManager.UnitTests\SchemaManager.UnitTests.csproj", "{094C7BF3-C299-5079-E53E-E5655CBD69B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer.Tests.Integration", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.SqlServer.Tests.Integration\Microsoft.Health.SqlServer.Tests.Integration.csproj", "{7CDF7D1F-C1AF-F066-5B12-612A1324E231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Test.Utilities.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.Test.Common.Tests\Microsoft.Health.Test.Utilities.UnitTests.csproj", "{A46C2525-402A-76EE-E747-8AAA8D77DC67}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Functions.Worker.Examples", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.Functions.Worker.Examples\Microsoft.Health.Functions.Worker.Examples.csproj", "{54E6CC94-189A-EF96-A09B-D2851F3FC2B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer.Tests.E2E", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.SqlServer.Tests.E2E\Microsoft.Health.SqlServer.Tests.E2E.csproj", "{557BE150-D69E-88E6-1731-8AEA7CB3BBDE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Functions.Worker.Tests.Integration", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.Functions.Worker.Tests.Integration\Microsoft.Health.Functions.Worker.Tests.Integration.csproj", "{1DDD9806-DA25-A6B0-1220-539F98ABE933}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Test.Utilities", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.Test.Common\Microsoft.Health.Test.Utilities.csproj", "{A559EC57-E90D-5698-1DFC-5624F98E3461}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer.Web", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\test\Microsoft.Health.SqlServer.Web\Microsoft.Health.SqlServer.Web.csproj", "{E5CC3218-D40F-8145-40ED-653025A7B6CD}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{DC8BD3EE-3A68-6B4C-2333-B6CCE607D3BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Extensions.BuildTimeCodeGenerator", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\tools\Microsoft.Health.Extensions.BuildTimeCodeGenerator\Microsoft.Health.Extensions.BuildTimeCodeGenerator.csproj", "{85790AEE-826C-51A1-B6EE-F911BFC5D6F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Tools.Sql.Tasks", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\tools\Microsoft.Health.Tools.Sql.Tasks\Microsoft.Health.Tools.Sql.Tasks.csproj", "{83B58E66-F113-AAC3-E665-CFE552DDF1C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchemaManager", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\tools\SchemaManager\SchemaManager.csproj", "{79F16A7C-763E-1DED-4266-EB5B46FB181E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Tools.Sql.Tasks.Tests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\tools\Microsoft.Health.Tools.Sql.Tasks.Tests\Microsoft.Health.Tools.Sql.Tasks.Tests.csproj", "{7F1B0DEA-C265-E37D-5EB3-A5D288513234}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{08B08872-19AA-16E1-CEBB-2A362A40D8C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Operations.Functions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Operations.Functions\Microsoft.Health.Operations.Functions.csproj", "{0F999002-4F08-B0E3-9B65-ADAAD4B5236D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer.Api", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.SqlServer.Api\Microsoft.Health.SqlServer.Api.csproj", "{DA375562-9914-BAB2-6B38-F23CD5106DA6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.SqlServer.UnitTests\Microsoft.Health.SqlServer.UnitTests.csproj", "{79FE7783-4981-781D-8D15-850C6E72A172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Core", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Core\Microsoft.Health.Core.csproj", "{46FEE095-BCEC-C1B5-EDAA-F60457FDE18B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Operations.Functions.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Operations.Functions.UnitTests\Microsoft.Health.Operations.Functions.UnitTests.csproj", "{ADAACEEB-8218-1DAB-1522-383A0E20FBE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.MeasurementUtility", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.MeasurementUtility\Microsoft.Health.MeasurementUtility.csproj", "{96AE55ED-330D-C6EF-A7D3-A75F94236A2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.SqlServer\Microsoft.Health.SqlServer.csproj", "{50A9E2B0-4AE1-CD6C-5469-A27426244A5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Blob.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Blob.UnitTests\Microsoft.Health.Blob.UnitTests.csproj", "{DE2C70D7-DC1B-ECF0-F6E5-817DB0C43940}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Functions.Extensions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Functions.Extensions\Microsoft.Health.Functions.Extensions.csproj", "{99047046-6345-7B25-B50E-DDFDB84E59DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Client", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Client\Microsoft.Health.Client.csproj", "{BA199021-4F12-0347-2106-79C4D8DEB413}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.EventGrid", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.EventGrid\Microsoft.Health.EventGrid.csproj", "{E113CB35-A78A-1F41-F0C4-7C3A22FF7F33}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Api", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Api\Microsoft.Health.Api.csproj", "{DB274CC1-4461-1565-9F28-7A96AB85DB05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Encryption.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Encryption.UnitTests\Microsoft.Health.Encryption.UnitTests.csproj", "{2968FA03-04C8-C027-C479-33F40AF79E44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Extensions.DependencyInjection", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Extensions.DependencyInjection\Microsoft.Health.Extensions.DependencyInjection.csproj", "{C32BEDBC-CD23-2CD0-E370-590EA9145D21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.SqlServer.Api.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.SqlServer.Api.UnitTests\Microsoft.Health.SqlServer.Api.UnitTests.csproj", "{F2757826-49BD-82FC-2D68-124258FEB2BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Operations.Functions.Worker.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Operations.Functions.Worker.UnitTests\Microsoft.Health.Operations.Functions.Worker.UnitTests.csproj", "{1624A4BA-C8C5-C5F4-F91D-1A830873BC3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.EventGrid.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.EventGrid.UnitTests\Microsoft.Health.EventGrid.UnitTests.csproj", "{F377F763-56DB-7C01-0C71-A57CDC71E513}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Functions.Extensions.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Functions.Extensions.UnitTests\Microsoft.Health.Functions.Extensions.UnitTests.csproj", "{FC98784F-630E-307E-804F-4C3C85B9A793}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Operations", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Operations\Microsoft.Health.Operations.csproj", "{C29D5CA0-BF88-5D0B-2392-6967EB08A416}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Api.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Api.UnitTests\Microsoft.Health.Api.UnitTests.csproj", "{9ABB2DB2-FEE8-4807-F5BC-49F7BE389F0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Blob", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Blob\Microsoft.Health.Blob.csproj", "{1714DA0F-B9F4-E568-45B9-33BDD793E3D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Operations.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Operations.UnitTests\Microsoft.Health.Operations.UnitTests.csproj", "{4BBAFC0A-53D7-0165-1A5C-4A5B1C76AF4C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Client.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Client.UnitTests\Microsoft.Health.Client.UnitTests.csproj", "{0CB15821-6ED6-913E-063D-4A2525AE8309}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Extensions.DependencyInjection.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Extensions.DependencyInjection.UnitTests\Microsoft.Health.Extensions.DependencyInjection.UnitTests.csproj", "{9C78D9B4-0D53-B0EB-D72B-863CF4A1B6B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Core.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Core.UnitTests\Microsoft.Health.Core.UnitTests.csproj", "{4575E357-337E-EF7A-A9B6-5BF94F3F8178}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Checkpoints", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Checkpoints\Microsoft.Health.Checkpoints.csproj", "{9A98A4CF-32DA-EC89-9614-95256999DDE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.MeasurementUtility.UnitTests", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.MeasurementUtility.UnitTests\Microsoft.Health.MeasurementUtility.UnitTests.csproj", "{9872C4D4-40AB-E451-C78B-D1005184615F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Operations.Functions.Worker", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Operations.Functions.Worker\Microsoft.Health.Operations.Functions.Worker.csproj", "{F0E10CAE-2272-BBB6-F2DE-E2D1B8A36559}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Abstractions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Abstractions\Microsoft.Health.Abstractions.csproj", "{78BF2FF0-32E3-598A-6B39-499FE0CA76C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.Health.Encryption", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\shared-components\src\Microsoft.Health.Encryption\Microsoft.Health.Encryption.csproj", "{7399C3F1-C690-7E9F-6DD6-4B498F94A150}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "mscloudintegrations", "mscloudintegrations", "{50EA8653-91E5-BAB7-89BF-E96D9B58B0B6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{DBC5906F-28A6-6844-09EF-80C9EA83EA98}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "acs-to-teams-meeting", "acs-to-teams-meeting", "{EB5264B4-B8A1-B979-6678-D3280334D26E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "server", "server", "{62EAAFAA-2C1F-029B-80AA-EE414FB478F5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csharp", "csharp", "{69D9144E-4FF0-EC22-AE62-B4E51EDD84E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GraphACSFunctions", "$remote-workspaces-srv\srv-ecampuslerning.git\ecampuslearning-project-system\remote-development\containers\devcon-cloudnetwork\mscloudintegrations\samples\acs-to-teams-meeting\server\csharp\GraphACSFunctions\GraphACSFunctions.csproj", "{7C198177-69C7-FEB6-6ADA-F6CAE6A6197C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5900FC18-20D9-2F0A-AE4A-003DE5A650DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5900FC18-20D9-2F0A-AE4A-003DE5A650DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5900FC18-20D9-2F0A-AE4A-003DE5A650DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5900FC18-20D9-2F0A-AE4A-003DE5A650DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9B2F22B-EF7F-A03C-4084-A58021E10772}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9B2F22B-EF7F-A03C-4084-A58021E10772}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9B2F22B-EF7F-A03C-4084-A58021E10772}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9B2F22B-EF7F-A03C-4084-A58021E10772}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C500B51-847E-8D3B-64BF-261D177FC6ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C500B51-847E-8D3B-64BF-261D177FC6ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C500B51-847E-8D3B-64BF-261D177FC6ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C500B51-847E-8D3B-64BF-261D177FC6ED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37887D9A-AA41-234B-B3F5-72D9A339D23F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37887D9A-AA41-234B-B3F5-72D9A339D23F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37887D9A-AA41-234B-B3F5-72D9A339D23F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37887D9A-AA41-234B-B3F5-72D9A339D23F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A42DE45-31AB-D599-8E6D-F6C4BA001DE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A42DE45-31AB-D599-8E6D-F6C4BA001DE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A42DE45-31AB-D599-8E6D-F6C4BA001DE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A42DE45-31AB-D599-8E6D-F6C4BA001DE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFB23D3E-4565-716C-2B6D-CD52B692FE57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFB23D3E-4565-716C-2B6D-CD52B692FE57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFB23D3E-4565-716C-2B6D-CD52B692FE57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFB23D3E-4565-716C-2B6D-CD52B692FE57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7189D965-AD81-7EB5-EA61-319DA5620737}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7189D965-AD81-7EB5-EA61-319DA5620737}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7189D965-AD81-7EB5-EA61-319DA5620737}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7189D965-AD81-7EB5-EA61-319DA5620737}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78C49F65-B86A-C1AE-93D4-BC5F1A598341}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78C49F65-B86A-C1AE-93D4-BC5F1A598341}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78C49F65-B86A-C1AE-93D4-BC5F1A598341}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78C49F65-B86A-C1AE-93D4-BC5F1A598341}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6504EEAE-1F0E-5B94-5599-6360998BE817}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6504EEAE-1F0E-5B94-5599-6360998BE817}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6504EEAE-1F0E-5B94-5599-6360998BE817}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6504EEAE-1F0E-5B94-5599-6360998BE817}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C0CB166-8852-1D34-BD5D-6F69E513ADAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C0CB166-8852-1D34-BD5D-6F69E513ADAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C0CB166-8852-1D34-BD5D-6F69E513ADAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C0CB166-8852-1D34-BD5D-6F69E513ADAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE053446-E801-330A-179B-85C9A71EBA80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE053446-E801-330A-179B-85C9A71EBA80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE053446-E801-330A-179B-85C9A71EBA80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE053446-E801-330A-179B-85C9A71EBA80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49417713-4E69-2B09-7417-55F20F0DC970}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49417713-4E69-2B09-7417-55F20F0DC970}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49417713-4E69-2B09-7417-55F20F0DC970}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49417713-4E69-2B09-7417-55F20F0DC970}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99AD7808-00B4-B10A-A277-031A901290CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99AD7808-00B4-B10A-A277-031A901290CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99AD7808-00B4-B10A-A277-031A901290CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99AD7808-00B4-B10A-A277-031A901290CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4FDB42BC-C539-6DA8-EC18-043CBDF1C150}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FDB42BC-C539-6DA8-EC18-043CBDF1C150}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FDB42BC-C539-6DA8-EC18-043CBDF1C150}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FDB42BC-C539-6DA8-EC18-043CBDF1C150}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EE14959-27AB-9AD1-BB74-2540EA8A4F1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EE14959-27AB-9AD1-BB74-2540EA8A4F1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EE14959-27AB-9AD1-BB74-2540EA8A4F1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EE14959-27AB-9AD1-BB74-2540EA8A4F1B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{21816BCB-7691-48A8-E3B4-1E8A04948F26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{21816BCB-7691-48A8-E3B4-1E8A04948F26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{21816BCB-7691-48A8-E3B4-1E8A04948F26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{21816BCB-7691-48A8-E3B4-1E8A04948F26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C98DC34-3834-6004-4FB0-A8AC9DF2D1B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C98DC34-3834-6004-4FB0-A8AC9DF2D1B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C98DC34-3834-6004-4FB0-A8AC9DF2D1B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C98DC34-3834-6004-4FB0-A8AC9DF2D1B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B956736F-A5DF-0ADF-E551-41CD7BD9BD81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B956736F-A5DF-0ADF-E551-41CD7BD9BD81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B956736F-A5DF-0ADF-E551-41CD7BD9BD81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B956736F-A5DF-0ADF-E551-41CD7BD9BD81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFCB936C-FAB8-4AE1-4766-1E9B698E0C03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFCB936C-FAB8-4AE1-4766-1E9B698E0C03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFCB936C-FAB8-4AE1-4766-1E9B698E0C03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFCB936C-FAB8-4AE1-4766-1E9B698E0C03}.Release|Any CPU.Build.0 = Release|Any CPU
+		{946FD009-995A-D9C7-75BA-5A8780D23276}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{946FD009-995A-D9C7-75BA-5A8780D23276}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{946FD009-995A-D9C7-75BA-5A8780D23276}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{946FD009-995A-D9C7-75BA-5A8780D23276}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFCD4E4D-E233-C0C1-87E2-92D1FE9C307F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFCD4E4D-E233-C0C1-87E2-92D1FE9C307F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFCD4E4D-E233-C0C1-87E2-92D1FE9C307F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFCD4E4D-E233-C0C1-87E2-92D1FE9C307F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF64D3C9-2D63-0DEB-48BE-067781F442C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF64D3C9-2D63-0DEB-48BE-067781F442C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF64D3C9-2D63-0DEB-48BE-067781F442C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF64D3C9-2D63-0DEB-48BE-067781F442C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C388A72-B23F-3640-FD5A-E3CF0BF88382}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C388A72-B23F-3640-FD5A-E3CF0BF88382}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C388A72-B23F-3640-FD5A-E3CF0BF88382}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C388A72-B23F-3640-FD5A-E3CF0BF88382}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FFFB29D-C188-07E4-E54E-C4BD25197323}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FFFB29D-C188-07E4-E54E-C4BD25197323}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FFFB29D-C188-07E4-E54E-C4BD25197323}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FFFB29D-C188-07E4-E54E-C4BD25197323}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A2B5977-BDD2-4CBD-75F3-B9981043C90C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A2B5977-BDD2-4CBD-75F3-B9981043C90C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A2B5977-BDD2-4CBD-75F3-B9981043C90C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A2B5977-BDD2-4CBD-75F3-B9981043C90C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{404D11DD-53C7-74B4-BD1B-42DD3AC57575}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{404D11DD-53C7-74B4-BD1B-42DD3AC57575}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{404D11DD-53C7-74B4-BD1B-42DD3AC57575}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{404D11DD-53C7-74B4-BD1B-42DD3AC57575}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46963540-A836-C889-B5E9-6325377735B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46963540-A836-C889-B5E9-6325377735B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46963540-A836-C889-B5E9-6325377735B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46963540-A836-C889-B5E9-6325377735B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B58166F7-A56F-68BB-AC38-EBA76183CAD2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B58166F7-A56F-68BB-AC38-EBA76183CAD2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B58166F7-A56F-68BB-AC38-EBA76183CAD2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B58166F7-A56F-68BB-AC38-EBA76183CAD2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9435EE4A-1E2F-D537-7080-46DE24266069}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9435EE4A-1E2F-D537-7080-46DE24266069}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9435EE4A-1E2F-D537-7080-46DE24266069}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9435EE4A-1E2F-D537-7080-46DE24266069}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D90422E8-3691-0394-5075-CBDF40BE60CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D90422E8-3691-0394-5075-CBDF40BE60CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D90422E8-3691-0394-5075-CBDF40BE60CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D90422E8-3691-0394-5075-CBDF40BE60CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4D76CA2-17EF-5545-8941-3FEABEDAF6A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4D76CA2-17EF-5545-8941-3FEABEDAF6A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4D76CA2-17EF-5545-8941-3FEABEDAF6A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4D76CA2-17EF-5545-8941-3FEABEDAF6A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3FDAF7E-B261-B65B-C117-B4458AE161EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3FDAF7E-B261-B65B-C117-B4458AE161EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3FDAF7E-B261-B65B-C117-B4458AE161EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3FDAF7E-B261-B65B-C117-B4458AE161EB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FAEC555-E622-55A9-4DEF-235A752E1892}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FAEC555-E622-55A9-4DEF-235A752E1892}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FAEC555-E622-55A9-4DEF-235A752E1892}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FAEC555-E622-55A9-4DEF-235A752E1892}.Release|Any CPU.Build.0 = Release|Any CPU
+		{823DE5AA-0075-FA38-FBD8-35F07536EE7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{823DE5AA-0075-FA38-FBD8-35F07536EE7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{823DE5AA-0075-FA38-FBD8-35F07536EE7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{823DE5AA-0075-FA38-FBD8-35F07536EE7A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{489ACD8D-B9A2-7E71-23A8-A424BA6EAF3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{489ACD8D-B9A2-7E71-23A8-A424BA6EAF3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{489ACD8D-B9A2-7E71-23A8-A424BA6EAF3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{489ACD8D-B9A2-7E71-23A8-A424BA6EAF3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9D2D495C-169E-0774-6CAA-13B640AD7BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D2D495C-169E-0774-6CAA-13B640AD7BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D2D495C-169E-0774-6CAA-13B640AD7BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D2D495C-169E-0774-6CAA-13B640AD7BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{858945DC-7C69-22EE-A97D-FA8F9E4AD83D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{858945DC-7C69-22EE-A97D-FA8F9E4AD83D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{858945DC-7C69-22EE-A97D-FA8F9E4AD83D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{858945DC-7C69-22EE-A97D-FA8F9E4AD83D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71C7E1C0-3140-34FF-F697-8BF247ECB235}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71C7E1C0-3140-34FF-F697-8BF247ECB235}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71C7E1C0-3140-34FF-F697-8BF247ECB235}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71C7E1C0-3140-34FF-F697-8BF247ECB235}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B2DDCAD-64DD-C103-2CE0-DF5D72240C0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B2DDCAD-64DD-C103-2CE0-DF5D72240C0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B2DDCAD-64DD-C103-2CE0-DF5D72240C0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B2DDCAD-64DD-C103-2CE0-DF5D72240C0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B82758F4-FE06-B0A4-F229-99627E0B2E33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B82758F4-FE06-B0A4-F229-99627E0B2E33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B82758F4-FE06-B0A4-F229-99627E0B2E33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B82758F4-FE06-B0A4-F229-99627E0B2E33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B425D5B2-9DB0-4DFB-17F5-35A8F2412C2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B425D5B2-9DB0-4DFB-17F5-35A8F2412C2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B425D5B2-9DB0-4DFB-17F5-35A8F2412C2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B425D5B2-9DB0-4DFB-17F5-35A8F2412C2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8316286A-5931-B2C6-33AE-E9A7521BC45E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8316286A-5931-B2C6-33AE-E9A7521BC45E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8316286A-5931-B2C6-33AE-E9A7521BC45E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8316286A-5931-B2C6-33AE-E9A7521BC45E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E6794F9-9DB9-1E66-B121-BC60C6CF75D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E6794F9-9DB9-1E66-B121-BC60C6CF75D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E6794F9-9DB9-1E66-B121-BC60C6CF75D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E6794F9-9DB9-1E66-B121-BC60C6CF75D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B25883F-2E0F-B992-844B-E5AB6F0FE786}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B25883F-2E0F-B992-844B-E5AB6F0FE786}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B25883F-2E0F-B992-844B-E5AB6F0FE786}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B25883F-2E0F-B992-844B-E5AB6F0FE786}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B5B8526-853C-EA15-BBB2-7681B1B9877D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B5B8526-853C-EA15-BBB2-7681B1B9877D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B5B8526-853C-EA15-BBB2-7681B1B9877D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B5B8526-853C-EA15-BBB2-7681B1B9877D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DAA842CC-8A7E-0FEC-9337-A28812A795CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAA842CC-8A7E-0FEC-9337-A28812A795CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAA842CC-8A7E-0FEC-9337-A28812A795CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAA842CC-8A7E-0FEC-9337-A28812A795CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA3A36B3-49A1-4DD1-7E55-8807F7688A88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA3A36B3-49A1-4DD1-7E55-8807F7688A88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA3A36B3-49A1-4DD1-7E55-8807F7688A88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA3A36B3-49A1-4DD1-7E55-8807F7688A88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF1EE639-D4A6-D9EB-DBE0-045C4D30C71C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF1EE639-D4A6-D9EB-DBE0-045C4D30C71C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF1EE639-D4A6-D9EB-DBE0-045C4D30C71C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF1EE639-D4A6-D9EB-DBE0-045C4D30C71C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{094C7BF3-C299-5079-E53E-E5655CBD69B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{094C7BF3-C299-5079-E53E-E5655CBD69B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{094C7BF3-C299-5079-E53E-E5655CBD69B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{094C7BF3-C299-5079-E53E-E5655CBD69B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CDF7D1F-C1AF-F066-5B12-612A1324E231}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CDF7D1F-C1AF-F066-5B12-612A1324E231}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CDF7D1F-C1AF-F066-5B12-612A1324E231}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CDF7D1F-C1AF-F066-5B12-612A1324E231}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A46C2525-402A-76EE-E747-8AAA8D77DC67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A46C2525-402A-76EE-E747-8AAA8D77DC67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A46C2525-402A-76EE-E747-8AAA8D77DC67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A46C2525-402A-76EE-E747-8AAA8D77DC67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54E6CC94-189A-EF96-A09B-D2851F3FC2B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54E6CC94-189A-EF96-A09B-D2851F3FC2B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54E6CC94-189A-EF96-A09B-D2851F3FC2B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54E6CC94-189A-EF96-A09B-D2851F3FC2B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{557BE150-D69E-88E6-1731-8AEA7CB3BBDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{557BE150-D69E-88E6-1731-8AEA7CB3BBDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{557BE150-D69E-88E6-1731-8AEA7CB3BBDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{557BE150-D69E-88E6-1731-8AEA7CB3BBDE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DDD9806-DA25-A6B0-1220-539F98ABE933}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DDD9806-DA25-A6B0-1220-539F98ABE933}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DDD9806-DA25-A6B0-1220-539F98ABE933}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DDD9806-DA25-A6B0-1220-539F98ABE933}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A559EC57-E90D-5698-1DFC-5624F98E3461}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A559EC57-E90D-5698-1DFC-5624F98E3461}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A559EC57-E90D-5698-1DFC-5624F98E3461}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A559EC57-E90D-5698-1DFC-5624F98E3461}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5CC3218-D40F-8145-40ED-653025A7B6CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5CC3218-D40F-8145-40ED-653025A7B6CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5CC3218-D40F-8145-40ED-653025A7B6CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5CC3218-D40F-8145-40ED-653025A7B6CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{85790AEE-826C-51A1-B6EE-F911BFC5D6F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{85790AEE-826C-51A1-B6EE-F911BFC5D6F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{85790AEE-826C-51A1-B6EE-F911BFC5D6F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{85790AEE-826C-51A1-B6EE-F911BFC5D6F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83B58E66-F113-AAC3-E665-CFE552DDF1C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83B58E66-F113-AAC3-E665-CFE552DDF1C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83B58E66-F113-AAC3-E665-CFE552DDF1C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83B58E66-F113-AAC3-E665-CFE552DDF1C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79F16A7C-763E-1DED-4266-EB5B46FB181E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79F16A7C-763E-1DED-4266-EB5B46FB181E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79F16A7C-763E-1DED-4266-EB5B46FB181E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79F16A7C-763E-1DED-4266-EB5B46FB181E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F1B0DEA-C265-E37D-5EB3-A5D288513234}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F1B0DEA-C265-E37D-5EB3-A5D288513234}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F1B0DEA-C265-E37D-5EB3-A5D288513234}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F1B0DEA-C265-E37D-5EB3-A5D288513234}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F999002-4F08-B0E3-9B65-ADAAD4B5236D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F999002-4F08-B0E3-9B65-ADAAD4B5236D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F999002-4F08-B0E3-9B65-ADAAD4B5236D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F999002-4F08-B0E3-9B65-ADAAD4B5236D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA375562-9914-BAB2-6B38-F23CD5106DA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA375562-9914-BAB2-6B38-F23CD5106DA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA375562-9914-BAB2-6B38-F23CD5106DA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA375562-9914-BAB2-6B38-F23CD5106DA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79FE7783-4981-781D-8D15-850C6E72A172}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79FE7783-4981-781D-8D15-850C6E72A172}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79FE7783-4981-781D-8D15-850C6E72A172}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79FE7783-4981-781D-8D15-850C6E72A172}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46FEE095-BCEC-C1B5-EDAA-F60457FDE18B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46FEE095-BCEC-C1B5-EDAA-F60457FDE18B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46FEE095-BCEC-C1B5-EDAA-F60457FDE18B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46FEE095-BCEC-C1B5-EDAA-F60457FDE18B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADAACEEB-8218-1DAB-1522-383A0E20FBE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADAACEEB-8218-1DAB-1522-383A0E20FBE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADAACEEB-8218-1DAB-1522-383A0E20FBE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADAACEEB-8218-1DAB-1522-383A0E20FBE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{96AE55ED-330D-C6EF-A7D3-A75F94236A2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{96AE55ED-330D-C6EF-A7D3-A75F94236A2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{96AE55ED-330D-C6EF-A7D3-A75F94236A2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{96AE55ED-330D-C6EF-A7D3-A75F94236A2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50A9E2B0-4AE1-CD6C-5469-A27426244A5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50A9E2B0-4AE1-CD6C-5469-A27426244A5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50A9E2B0-4AE1-CD6C-5469-A27426244A5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50A9E2B0-4AE1-CD6C-5469-A27426244A5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE2C70D7-DC1B-ECF0-F6E5-817DB0C43940}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE2C70D7-DC1B-ECF0-F6E5-817DB0C43940}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE2C70D7-DC1B-ECF0-F6E5-817DB0C43940}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE2C70D7-DC1B-ECF0-F6E5-817DB0C43940}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99047046-6345-7B25-B50E-DDFDB84E59DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99047046-6345-7B25-B50E-DDFDB84E59DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99047046-6345-7B25-B50E-DDFDB84E59DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99047046-6345-7B25-B50E-DDFDB84E59DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA199021-4F12-0347-2106-79C4D8DEB413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA199021-4F12-0347-2106-79C4D8DEB413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA199021-4F12-0347-2106-79C4D8DEB413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA199021-4F12-0347-2106-79C4D8DEB413}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E113CB35-A78A-1F41-F0C4-7C3A22FF7F33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E113CB35-A78A-1F41-F0C4-7C3A22FF7F33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E113CB35-A78A-1F41-F0C4-7C3A22FF7F33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E113CB35-A78A-1F41-F0C4-7C3A22FF7F33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB274CC1-4461-1565-9F28-7A96AB85DB05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB274CC1-4461-1565-9F28-7A96AB85DB05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB274CC1-4461-1565-9F28-7A96AB85DB05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB274CC1-4461-1565-9F28-7A96AB85DB05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2968FA03-04C8-C027-C479-33F40AF79E44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2968FA03-04C8-C027-C479-33F40AF79E44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2968FA03-04C8-C027-C479-33F40AF79E44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2968FA03-04C8-C027-C479-33F40AF79E44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C32BEDBC-CD23-2CD0-E370-590EA9145D21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C32BEDBC-CD23-2CD0-E370-590EA9145D21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C32BEDBC-CD23-2CD0-E370-590EA9145D21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C32BEDBC-CD23-2CD0-E370-590EA9145D21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2757826-49BD-82FC-2D68-124258FEB2BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2757826-49BD-82FC-2D68-124258FEB2BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2757826-49BD-82FC-2D68-124258FEB2BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2757826-49BD-82FC-2D68-124258FEB2BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1624A4BA-C8C5-C5F4-F91D-1A830873BC3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1624A4BA-C8C5-C5F4-F91D-1A830873BC3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1624A4BA-C8C5-C5F4-F91D-1A830873BC3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1624A4BA-C8C5-C5F4-F91D-1A830873BC3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F377F763-56DB-7C01-0C71-A57CDC71E513}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F377F763-56DB-7C01-0C71-A57CDC71E513}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F377F763-56DB-7C01-0C71-A57CDC71E513}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F377F763-56DB-7C01-0C71-A57CDC71E513}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC98784F-630E-307E-804F-4C3C85B9A793}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC98784F-630E-307E-804F-4C3C85B9A793}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC98784F-630E-307E-804F-4C3C85B9A793}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC98784F-630E-307E-804F-4C3C85B9A793}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C29D5CA0-BF88-5D0B-2392-6967EB08A416}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C29D5CA0-BF88-5D0B-2392-6967EB08A416}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C29D5CA0-BF88-5D0B-2392-6967EB08A416}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C29D5CA0-BF88-5D0B-2392-6967EB08A416}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9ABB2DB2-FEE8-4807-F5BC-49F7BE389F0B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9ABB2DB2-FEE8-4807-F5BC-49F7BE389F0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9ABB2DB2-FEE8-4807-F5BC-49F7BE389F0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9ABB2DB2-FEE8-4807-F5BC-49F7BE389F0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1714DA0F-B9F4-E568-45B9-33BDD793E3D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1714DA0F-B9F4-E568-45B9-33BDD793E3D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1714DA0F-B9F4-E568-45B9-33BDD793E3D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1714DA0F-B9F4-E568-45B9-33BDD793E3D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4BBAFC0A-53D7-0165-1A5C-4A5B1C76AF4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BBAFC0A-53D7-0165-1A5C-4A5B1C76AF4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BBAFC0A-53D7-0165-1A5C-4A5B1C76AF4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BBAFC0A-53D7-0165-1A5C-4A5B1C76AF4C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CB15821-6ED6-913E-063D-4A2525AE8309}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CB15821-6ED6-913E-063D-4A2525AE8309}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CB15821-6ED6-913E-063D-4A2525AE8309}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CB15821-6ED6-913E-063D-4A2525AE8309}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C78D9B4-0D53-B0EB-D72B-863CF4A1B6B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C78D9B4-0D53-B0EB-D72B-863CF4A1B6B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C78D9B4-0D53-B0EB-D72B-863CF4A1B6B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C78D9B4-0D53-B0EB-D72B-863CF4A1B6B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4575E357-337E-EF7A-A9B6-5BF94F3F8178}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4575E357-337E-EF7A-A9B6-5BF94F3F8178}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4575E357-337E-EF7A-A9B6-5BF94F3F8178}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4575E357-337E-EF7A-A9B6-5BF94F3F8178}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A98A4CF-32DA-EC89-9614-95256999DDE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A98A4CF-32DA-EC89-9614-95256999DDE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A98A4CF-32DA-EC89-9614-95256999DDE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A98A4CF-32DA-EC89-9614-95256999DDE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9872C4D4-40AB-E451-C78B-D1005184615F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9872C4D4-40AB-E451-C78B-D1005184615F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9872C4D4-40AB-E451-C78B-D1005184615F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9872C4D4-40AB-E451-C78B-D1005184615F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0E10CAE-2272-BBB6-F2DE-E2D1B8A36559}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0E10CAE-2272-BBB6-F2DE-E2D1B8A36559}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0E10CAE-2272-BBB6-F2DE-E2D1B8A36559}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0E10CAE-2272-BBB6-F2DE-E2D1B8A36559}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78BF2FF0-32E3-598A-6B39-499FE0CA76C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78BF2FF0-32E3-598A-6B39-499FE0CA76C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78BF2FF0-32E3-598A-6B39-499FE0CA76C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78BF2FF0-32E3-598A-6B39-499FE0CA76C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7399C3F1-C690-7E9F-6DD6-4B498F94A150}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7399C3F1-C690-7E9F-6DD6-4B498F94A150}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7399C3F1-C690-7E9F-6DD6-4B498F94A150}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7399C3F1-C690-7E9F-6DD6-4B498F94A150}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C198177-69C7-FEB6-6ADA-F6CAE6A6197C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C198177-69C7-FEB6-6ADA-F6CAE6A6197C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C198177-69C7-FEB6-6ADA-F6CAE6A6197C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C198177-69C7-FEB6-6ADA-F6CAE6A6197C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A72043FD-DEB3-8267-0D0B-75A08B4B9BD5} = {1F68FE8B-BDE9-939A-2707-447D90144D1B}
+		{869C215A-DDE4-58AF-1FC5-3AEBDDF2B261} = {A72043FD-DEB3-8267-0D0B-75A08B4B9BD5}
+		{5900FC18-20D9-2F0A-AE4A-003DE5A650DF} = {869C215A-DDE4-58AF-1FC5-3AEBDDF2B261}
+		{C9B2F22B-EF7F-A03C-4084-A58021E10772} = {869C215A-DDE4-58AF-1FC5-3AEBDDF2B261}
+		{FB6009EA-4448-0DF2-C217-4F510124F647} = {1F68FE8B-BDE9-939A-2707-447D90144D1B}
+		{44BD0B01-3CB6-63EF-36CF-5E6E0F775FB7} = {FB6009EA-4448-0DF2-C217-4F510124F647}
+		{3C500B51-847E-8D3B-64BF-261D177FC6ED} = {44BD0B01-3CB6-63EF-36CF-5E6E0F775FB7}
+		{37887D9A-AA41-234B-B3F5-72D9A339D23F} = {44BD0B01-3CB6-63EF-36CF-5E6E0F775FB7}
+		{D51999E0-232A-6E76-2E70-B2B8D9CB62FA} = {FB6009EA-4448-0DF2-C217-4F510124F647}
+		{2A42DE45-31AB-D599-8E6D-F6C4BA001DE4} = {D51999E0-232A-6E76-2E70-B2B8D9CB62FA}
+		{AFB23D3E-4565-716C-2B6D-CD52B692FE57} = {D51999E0-232A-6E76-2E70-B2B8D9CB62FA}
+		{781083D2-52AB-6224-ECFB-77BEAF81E029} = {FB6009EA-4448-0DF2-C217-4F510124F647}
+		{7189D965-AD81-7EB5-EA61-319DA5620737} = {781083D2-52AB-6224-ECFB-77BEAF81E029}
+		{78C49F65-B86A-C1AE-93D4-BC5F1A598341} = {781083D2-52AB-6224-ECFB-77BEAF81E029}
+		{7217BEF2-8799-E53A-9D4E-FA6333B0683A} = {FB6009EA-4448-0DF2-C217-4F510124F647}
+		{6504EEAE-1F0E-5B94-5599-6360998BE817} = {7217BEF2-8799-E53A-9D4E-FA6333B0683A}
+		{4C0CB166-8852-1D34-BD5D-6F69E513ADAC} = {7217BEF2-8799-E53A-9D4E-FA6333B0683A}
+		{AE053446-E801-330A-179B-85C9A71EBA80} = {7217BEF2-8799-E53A-9D4E-FA6333B0683A}
+		{49417713-4E69-2B09-7417-55F20F0DC970} = {7217BEF2-8799-E53A-9D4E-FA6333B0683A}
+		{AD05BE90-86CC-11EC-8E2D-C918BE97A2FB} = {FB6009EA-4448-0DF2-C217-4F510124F647}
+		{99AD7808-00B4-B10A-A277-031A901290CC} = {AD05BE90-86CC-11EC-8E2D-C918BE97A2FB}
+		{78323907-6527-DC81-786E-9A004ECF14C7} = {FB6009EA-4448-0DF2-C217-4F510124F647}
+		{4FDB42BC-C539-6DA8-EC18-043CBDF1C150} = {78323907-6527-DC81-786E-9A004ECF14C7}
+		{CB6BF04B-B50A-082B-8B57-4A65C5928F95} = {1F68FE8B-BDE9-939A-2707-447D90144D1B}
+		{D7675BFC-7306-EB5B-7476-38CBD91BFC19} = {CB6BF04B-B50A-082B-8B57-4A65C5928F95}
+		{78FC9BCA-3AE1-FB39-57AF-16A389A084BF} = {D7675BFC-7306-EB5B-7476-38CBD91BFC19}
+		{6EE14959-27AB-9AD1-BB74-2540EA8A4F1B} = {78FC9BCA-3AE1-FB39-57AF-16A389A084BF}
+		{E680C5ED-8FD9-52A8-BE64-EE7FC7609479} = {D7675BFC-7306-EB5B-7476-38CBD91BFC19}
+		{21816BCB-7691-48A8-E3B4-1E8A04948F26} = {E680C5ED-8FD9-52A8-BE64-EE7FC7609479}
+		{F271620B-5F60-5618-2776-092B67523921} = {D7675BFC-7306-EB5B-7476-38CBD91BFC19}
+		{7C98DC34-3834-6004-4FB0-A8AC9DF2D1B4} = {F271620B-5F60-5618-2776-092B67523921}
+		{67F70CFB-83FA-DD06-C2D5-BB7C0530B5BD} = {D7675BFC-7306-EB5B-7476-38CBD91BFC19}
+		{B956736F-A5DF-0ADF-E551-41CD7BD9BD81} = {67F70CFB-83FA-DD06-C2D5-BB7C0530B5BD}
+		{F72B2766-812F-3892-6AB0-75F213D58212} = {1F68FE8B-BDE9-939A-2707-447D90144D1B}
+		{32E0BD6B-0A6F-C771-AD57-1CA7693E7F5D} = {F72B2766-812F-3892-6AB0-75F213D58212}
+		{78950C71-1291-35C3-59C2-1CFDB858F815} = {32E0BD6B-0A6F-C771-AD57-1CA7693E7F5D}
+		{8835A319-A8A0-F0B9-3D12-33D6623EAF29} = {78950C71-1291-35C3-59C2-1CFDB858F815}
+		{FFCB936C-FAB8-4AE1-4766-1E9B698E0C03} = {8835A319-A8A0-F0B9-3D12-33D6623EAF29}
+		{946FD009-995A-D9C7-75BA-5A8780D23276} = {8835A319-A8A0-F0B9-3D12-33D6623EAF29}
+		{FFCD4E4D-E233-C0C1-87E2-92D1FE9C307F} = {8835A319-A8A0-F0B9-3D12-33D6623EAF29}
+		{BF64D3C9-2D63-0DEB-48BE-067781F442C6} = {8835A319-A8A0-F0B9-3D12-33D6623EAF29}
+		{6C388A72-B23F-3640-FD5A-E3CF0BF88382} = {8835A319-A8A0-F0B9-3D12-33D6623EAF29}
+		{6234DC1B-82B1-9DDA-46A6-B3598BAE2D6C} = {A72043FD-DEB3-8267-0D0B-75A08B4B9BD5}
+		{6B918995-A397-B306-FAB0-2442B13EEEE6} = {6234DC1B-82B1-9DDA-46A6-B3598BAE2D6C}
+		{C29518C4-BE95-41D2-00D9-364FD8604997} = {6B918995-A397-B306-FAB0-2442B13EEEE6}
+		{FF261D9F-205B-957D-5F58-4C8118CB44B0} = {C29518C4-BE95-41D2-00D9-364FD8604997}
+		{9FFFB29D-C188-07E4-E54E-C4BD25197323} = {FF261D9F-205B-957D-5F58-4C8118CB44B0}
+		{03B5DCCB-7EEF-6A1F-0FC5-348045CE39E0} = {C29518C4-BE95-41D2-00D9-364FD8604997}
+		{8A2B5977-BDD2-4CBD-75F3-B9981043C90C} = {03B5DCCB-7EEF-6A1F-0FC5-348045CE39E0}
+		{ABF35CA9-9822-BB8E-0033-C81E8EFA76F1} = {C29518C4-BE95-41D2-00D9-364FD8604997}
+		{404D11DD-53C7-74B4-BD1B-42DD3AC57575} = {ABF35CA9-9822-BB8E-0033-C81E8EFA76F1}
+		{32651876-0376-2B4C-F65F-1CF0A54F5194} = {C29518C4-BE95-41D2-00D9-364FD8604997}
+		{46963540-A836-C889-B5E9-6325377735B1} = {32651876-0376-2B4C-F65F-1CF0A54F5194}
+		{CDF7670D-3EE5-229A-15CA-4000F45E6B0F} = {78950C71-1291-35C3-59C2-1CFDB858F815}
+		{DA83E103-DB73-76D2-61BE-84E89F7AB037} = {CDF7670D-3EE5-229A-15CA-4000F45E6B0F}
+		{693617B4-517E-F468-B7E4-6E0465229A4F} = {DA83E103-DB73-76D2-61BE-84E89F7AB037}
+		{B58166F7-A56F-68BB-AC38-EBA76183CAD2} = {693617B4-517E-F468-B7E4-6E0465229A4F}
+		{8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D} = {CDF7670D-3EE5-229A-15CA-4000F45E6B0F}
+		{319AD263-40F4-A77A-BB9C-045104B9967D} = {8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}
+		{9435EE4A-1E2F-D537-7080-46DE24266069} = {319AD263-40F4-A77A-BB9C-045104B9967D}
+		{D90422E8-3691-0394-5075-CBDF40BE60CA} = {319AD263-40F4-A77A-BB9C-045104B9967D}
+		{F8462D13-1F59-934D-4FF1-8CF1E6C6670F} = {8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}
+		{B4D76CA2-17EF-5545-8941-3FEABEDAF6A4} = {F8462D13-1F59-934D-4FF1-8CF1E6C6670F}
+		{E3FDAF7E-B261-B65B-C117-B4458AE161EB} = {F8462D13-1F59-934D-4FF1-8CF1E6C6670F}
+		{19DFAF2F-6231-B7C2-14E1-1B36ED51F423} = {8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}
+		{6FAEC555-E622-55A9-4DEF-235A752E1892} = {19DFAF2F-6231-B7C2-14E1-1B36ED51F423}
+		{823DE5AA-0075-FA38-FBD8-35F07536EE7A} = {19DFAF2F-6231-B7C2-14E1-1B36ED51F423}
+		{6DE086DF-2B97-294A-FF70-F5F9062CCE91} = {8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}
+		{489ACD8D-B9A2-7E71-23A8-A424BA6EAF3F} = {6DE086DF-2B97-294A-FF70-F5F9062CCE91}
+		{9D2D495C-169E-0774-6CAA-13B640AD7BFE} = {6DE086DF-2B97-294A-FF70-F5F9062CCE91}
+		{858945DC-7C69-22EE-A97D-FA8F9E4AD83D} = {6DE086DF-2B97-294A-FF70-F5F9062CCE91}
+		{71C7E1C0-3140-34FF-F697-8BF247ECB235} = {6DE086DF-2B97-294A-FF70-F5F9062CCE91}
+		{00E25AA2-A523-8F04-47F3-EDD3E680AE2F} = {8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}
+		{0B2DDCAD-64DD-C103-2CE0-DF5D72240C0E} = {00E25AA2-A523-8F04-47F3-EDD3E680AE2F}
+		{139B26D7-EF1E-6C70-BC7A-BD6E868D8092} = {8D47FCCB-1521-E2CE-7ED4-7CF3533FCF7D}
+		{B82758F4-FE06-B0A4-F229-99627E0B2E33} = {139B26D7-EF1E-6C70-BC7A-BD6E868D8092}
+		{9D8FEBC2-A771-2D6F-BF1D-5413E169CB07} = {78950C71-1291-35C3-59C2-1CFDB858F815}
+		{FD5D3E4A-6AAC-D5E4-A6E8-85EBFDBD1CBA} = {9D8FEBC2-A771-2D6F-BF1D-5413E169CB07}
+		{2D5FCA93-2A36-2DF5-BF85-7EE25C9A0AD9} = {FD5D3E4A-6AAC-D5E4-A6E8-85EBFDBD1CBA}
+		{B425D5B2-9DB0-4DFB-17F5-35A8F2412C2C} = {2D5FCA93-2A36-2DF5-BF85-7EE25C9A0AD9}
+		{8316286A-5931-B2C6-33AE-E9A7521BC45E} = {2D5FCA93-2A36-2DF5-BF85-7EE25C9A0AD9}
+		{1467EF6C-1677-6535-4D74-E8D4B1B49E83} = {78950C71-1291-35C3-59C2-1CFDB858F815}
+		{1F832F29-411C-2D7C-DE05-92032E6B675A} = {1467EF6C-1677-6535-4D74-E8D4B1B49E83}
+		{35B42C18-6219-7890-A0F5-2437D6B82B5E} = {1F832F29-411C-2D7C-DE05-92032E6B675A}
+		{0E6794F9-9DB9-1E66-B121-BC60C6CF75D6} = {35B42C18-6219-7890-A0F5-2437D6B82B5E}
+		{88D557D4-23CA-9E46-1E18-BD76F44DFBA1} = {1F832F29-411C-2D7C-DE05-92032E6B675A}
+		{2B25883F-2E0F-B992-844B-E5AB6F0FE786} = {88D557D4-23CA-9E46-1E18-BD76F44DFBA1}
+		{0797BFC9-8FCC-70EB-32BD-2DE38A2E2A72} = {1F832F29-411C-2D7C-DE05-92032E6B675A}
+		{2B5B8526-853C-EA15-BBB2-7681B1B9877D} = {0797BFC9-8FCC-70EB-32BD-2DE38A2E2A72}
+		{609BB7A2-6289-2CF7-0A70-73C108419A7A} = {1F832F29-411C-2D7C-DE05-92032E6B675A}
+		{DAA842CC-8A7E-0FEC-9337-A28812A795CD} = {609BB7A2-6289-2CF7-0A70-73C108419A7A}
+		{E1D73969-90DA-2C31-4791-FD323E23571A} = {78950C71-1291-35C3-59C2-1CFDB858F815}
+		{2D9FFD11-3D61-D4E4-FEE6-1890E4864830} = {E1D73969-90DA-2C31-4791-FD323E23571A}
+		{FA62ECDE-E300-942D-715F-B7DF9F4519CD} = {2D9FFD11-3D61-D4E4-FEE6-1890E4864830}
+		{5C757190-05FD-B461-AC9C-22C7A1EA6350} = {FA62ECDE-E300-942D-715F-B7DF9F4519CD}
+		{EA3A36B3-49A1-4DD1-7E55-8807F7688A88} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{DF1EE639-D4A6-D9EB-DBE0-045C4D30C71C} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{094C7BF3-C299-5079-E53E-E5655CBD69B2} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{7CDF7D1F-C1AF-F066-5B12-612A1324E231} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{A46C2525-402A-76EE-E747-8AAA8D77DC67} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{54E6CC94-189A-EF96-A09B-D2851F3FC2B7} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{557BE150-D69E-88E6-1731-8AEA7CB3BBDE} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{1DDD9806-DA25-A6B0-1220-539F98ABE933} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{A559EC57-E90D-5698-1DFC-5624F98E3461} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{E5CC3218-D40F-8145-40ED-653025A7B6CD} = {5C757190-05FD-B461-AC9C-22C7A1EA6350}
+		{DC8BD3EE-3A68-6B4C-2333-B6CCE607D3BB} = {FA62ECDE-E300-942D-715F-B7DF9F4519CD}
+		{85790AEE-826C-51A1-B6EE-F911BFC5D6F2} = {DC8BD3EE-3A68-6B4C-2333-B6CCE607D3BB}
+		{83B58E66-F113-AAC3-E665-CFE552DDF1C2} = {DC8BD3EE-3A68-6B4C-2333-B6CCE607D3BB}
+		{79F16A7C-763E-1DED-4266-EB5B46FB181E} = {DC8BD3EE-3A68-6B4C-2333-B6CCE607D3BB}
+		{7F1B0DEA-C265-E37D-5EB3-A5D288513234} = {DC8BD3EE-3A68-6B4C-2333-B6CCE607D3BB}
+		{08B08872-19AA-16E1-CEBB-2A362A40D8C9} = {FA62ECDE-E300-942D-715F-B7DF9F4519CD}
+		{0F999002-4F08-B0E3-9B65-ADAAD4B5236D} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{DA375562-9914-BAB2-6B38-F23CD5106DA6} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{79FE7783-4981-781D-8D15-850C6E72A172} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{46FEE095-BCEC-C1B5-EDAA-F60457FDE18B} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{ADAACEEB-8218-1DAB-1522-383A0E20FBE6} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{96AE55ED-330D-C6EF-A7D3-A75F94236A2C} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{50A9E2B0-4AE1-CD6C-5469-A27426244A5C} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{DE2C70D7-DC1B-ECF0-F6E5-817DB0C43940} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{99047046-6345-7B25-B50E-DDFDB84E59DC} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{BA199021-4F12-0347-2106-79C4D8DEB413} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{E113CB35-A78A-1F41-F0C4-7C3A22FF7F33} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{DB274CC1-4461-1565-9F28-7A96AB85DB05} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{2968FA03-04C8-C027-C479-33F40AF79E44} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{C32BEDBC-CD23-2CD0-E370-590EA9145D21} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{F2757826-49BD-82FC-2D68-124258FEB2BB} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{1624A4BA-C8C5-C5F4-F91D-1A830873BC3B} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{F377F763-56DB-7C01-0C71-A57CDC71E513} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{FC98784F-630E-307E-804F-4C3C85B9A793} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{C29D5CA0-BF88-5D0B-2392-6967EB08A416} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{9ABB2DB2-FEE8-4807-F5BC-49F7BE389F0B} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{1714DA0F-B9F4-E568-45B9-33BDD793E3D0} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{4BBAFC0A-53D7-0165-1A5C-4A5B1C76AF4C} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{0CB15821-6ED6-913E-063D-4A2525AE8309} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{9C78D9B4-0D53-B0EB-D72B-863CF4A1B6B0} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{4575E357-337E-EF7A-A9B6-5BF94F3F8178} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{9A98A4CF-32DA-EC89-9614-95256999DDE6} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{9872C4D4-40AB-E451-C78B-D1005184615F} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{F0E10CAE-2272-BBB6-F2DE-E2D1B8A36559} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{78BF2FF0-32E3-598A-6B39-499FE0CA76C2} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{7399C3F1-C690-7E9F-6DD6-4B498F94A150} = {08B08872-19AA-16E1-CEBB-2A362A40D8C9}
+		{50EA8653-91E5-BAB7-89BF-E96D9B58B0B6} = {2D9FFD11-3D61-D4E4-FEE6-1890E4864830}
+		{DBC5906F-28A6-6844-09EF-80C9EA83EA98} = {50EA8653-91E5-BAB7-89BF-E96D9B58B0B6}
+		{EB5264B4-B8A1-B979-6678-D3280334D26E} = {DBC5906F-28A6-6844-09EF-80C9EA83EA98}
+		{62EAAFAA-2C1F-029B-80AA-EE414FB478F5} = {EB5264B4-B8A1-B979-6678-D3280334D26E}
+		{69D9144E-4FF0-EC22-AE62-B4E51EDD84E3} = {62EAAFAA-2C1F-029B-80AA-EE414FB478F5}
+		{7C198177-69C7-FEB6-6ADA-F6CAE6A6197C} = {69D9144E-4FF0-EC22-AE62-B4E51EDD84E3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62E4C776-0639-442D-A030-DF76A71C2A9A}
+	EndGlobalSection
+EndGlobal

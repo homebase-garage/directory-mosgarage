@@ -1,0 +1,6 @@
+{
+    "azureFunctions.deploySubpath": "workflow-designtime",
+    "azureFunctions.projectLanguage": "Custom",
+    "azureFunctions.projectRuntime": "~4",
+    "ipynb.experimental.serialization": true
+}

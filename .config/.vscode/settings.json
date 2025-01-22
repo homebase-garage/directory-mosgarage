@@ -1,0 +1,4 @@
+{
+    "npm.enableRunFromFolder": true,
+    "cmake.sourceDirectory": "/home/ubuntu/Documents/.directory/.config/remotedevbase/curl"
+}

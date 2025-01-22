@@ -1,0 +1,33 @@
+{
+    "folders": [
+        {
+            "path": "../.."
+        }
+    ],
+    "settings": {
+        "GitpodVNC.newWindow": true,
+        "GitpodVNC.openVNC": true,
+        "GitpodVNC.startVNC": true,
+        "GitpodVNC.stopVNC": true,
+        "workbench.settings.openDefaultKeybindings": true,
+        "workbench.settings.openDefaultSettings": true,
+        "scm.alwaysShowActions": true,
+        "scm.alwaysShowRepositories": true,
+        "scm.workingSets.enabled": true,
+        "terminal.integrated.allowMnemonics": true,
+        "remote.localPortHost": "allInterfaces",
+        "notebook.experimental.generate": true,
+        "notebook.experimental.remoteSave": true,
+        "notebook.experimental.variablesView": true,
+        "notebook.formatOnSave.enabled": true,
+        "notebook.formatOnCellExecution": true,
+        "workbench.editor.autoLockGroups": {
+            "mainThreadWebview-markdown.preview": true,
+            "default": true
+        },
+        "terminal.integrated.accessibleViewPreserveCursorPosition": true,
+        "terminal.integrated.accessibleViewFocusOnCommandExecution": true,
+        "problems.showCurrentInStatus": true,
+        "chat.commandCenter.enabled": true
+    }
+}

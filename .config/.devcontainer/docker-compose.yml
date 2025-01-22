@@ -1,0 +1,15 @@
+services:
+  vscode:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - .:/workspaces
+      - /var/run/docker.sock:/var/run/docker.sock        
+    environment:
+      - USER_ID=1000
+      - GROUP_ID=1000
+    tty: true        
+    stdin_open: true                            
+    working_dir: /workspaces                    
+    user: ${USER_ID}:${GROUP_ID}                                                        
