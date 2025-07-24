@@ -1,7 +1,7 @@
 # Core Dependencies
 python-logstash==0.4.8
 elasticsearch==8.11.1
-requests==2.31.0
+requests==2.32.4
 python-dateutil==2.8.2
 schedule==1.2.1
 PyYAML==6.0.1
@@ -12,7 +12,7 @@ prometheus_client==0.19.0
 python-dotenv==1.0.0
 pandas==2.1.4
 numpy==1.26.2
-Flask==3.0.0
+Flask==3.1.1
 typing-extensions==4.9.0
 
 # OS-Specific Dependencies
@@ -82,9 +82,9 @@ pyvmomi==8.0.2.0.1
 vsphere-automation-sdk-python==1.86.0
 
 # Security & Encryption
-cryptography==41.0.7
+cryptography==44.0.1
 pyOpenSSL==23.3.0
-paramiko==3.4.0
+paramiko==3.5.1
 scp==0.14.5
 bcrypt==4.1.2
 
@@ -101,15 +101,15 @@ lz4==4.3.2
 zstandard==0.22.0
 
 # Database Connectors
-pymongo==4.6.1
+pymongo==4.6.3
 redis==5.0.1
 sqlalchemy==2.0.23
 psycopg2-binary==2.9.9
-mysql-connector-python==8.2.0
+mysql-connector-python==9.1.0
 
 # Testing & Development
 pytest==7.4.3
 pytest-cov==4.1.0
-black==23.12.0
+black==24.3.0
 flake8==6.1.0
 mypy==1.7.1
