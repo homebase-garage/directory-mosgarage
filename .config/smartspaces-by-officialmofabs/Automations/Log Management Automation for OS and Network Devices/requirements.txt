@@ -1,7 +1,7 @@
 # Core Dependencies
 python-logstash==0.4.8
 elasticsearch==8.11.1
-requests==2.31.0
+requests==2.33.0
 python-dateutil==2.8.2
 schedule==1.2.1
 PyYAML==6.0.1
@@ -82,7 +82,7 @@ pyvmomi==8.0.2.0.1
 vsphere-automation-sdk-python==1.86.0
 
 # Security & Encryption
-cryptography==41.0.7
+cryptography==46.0.6
 pyOpenSSL==23.3.0
 paramiko==3.4.0
 scp==0.14.5

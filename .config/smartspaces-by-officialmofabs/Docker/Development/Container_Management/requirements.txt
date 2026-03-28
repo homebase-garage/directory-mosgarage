@@ -3,5 +3,5 @@ boto3==1.34.7
 python-dotenv==1.0.0
 click==8.1.7
 rich==13.7.0
-requests==2.31.0
+requests==2.33.0
 pyyaml==6.0.1
